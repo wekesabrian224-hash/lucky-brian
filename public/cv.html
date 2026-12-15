@@ -1,0 +1,417 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lucky Brian — Full-Stack Developer CV</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --ink: #0f172a;
+        --ink-secondary: #334155;
+        --ink-muted: #64748b;
+        --accent: #0369a1;
+        --border: #cbd5e1;
+        --bg-page: #eef2f6;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        padding: 20px 16px 40px;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        color: var(--ink);
+        background: var(--bg-page);
+        line-height: 1.4;
+        font-size: 12.4px;
+      }
+
+      a {
+        color: var(--accent);
+        text-decoration: none;
+      }
+
+      a:hover {
+        text-decoration: underline;
+      }
+
+      .toolbar {
+        max-width: 816px;
+        margin: 0 auto 12px;
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 7px 13px;
+        border-radius: 7px;
+        font-size: 12.5px;
+        font-weight: 600;
+        cursor: pointer;
+        border: 1px solid var(--border);
+        background: #ffffff;
+        color: var(--ink);
+      }
+
+      .btn-primary {
+        background: var(--accent);
+        border-color: var(--accent);
+        color: #ffffff;
+      }
+
+      .sheet {
+        max-width: 816px;
+        margin: 0 auto;
+        padding: 32px 38px;
+        background: #ffffff;
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        box-shadow: 0 12px 28px -16px rgba(15, 23, 42, 0.18);
+      }
+
+      header {
+        border-bottom: 1.5px solid var(--ink);
+        padding-bottom: 9px;
+        margin-bottom: 12px;
+      }
+
+      .header-top {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 8px;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: 23.5px;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+      }
+
+      .role {
+        margin: 0;
+        font-size: 13.2px;
+        font-weight: 600;
+        color: var(--accent);
+      }
+
+      .contact-line {
+        margin-top: 5px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 4px 9px;
+        font-size: 11.6px;
+        color: var(--ink-secondary);
+      }
+
+      .sep {
+        color: var(--ink-muted);
+      }
+
+      section {
+        margin-bottom: 12px;
+      }
+
+      section:last-child {
+        margin-bottom: 0;
+      }
+
+      h2 {
+        margin: 0 0 5px;
+        font-size: 10.8px;
+        font-weight: 700;
+        letter-spacing: 0.09em;
+        text-transform: uppercase;
+        color: var(--accent);
+        border-bottom: 1px solid #e2e8f0;
+        padding-bottom: 3px;
+      }
+
+      p {
+        margin: 0;
+        color: var(--ink-secondary);
+      }
+
+      .skills-grid {
+        display: grid;
+        gap: 3px;
+      }
+
+      .skill-row {
+        color: var(--ink-secondary);
+        font-size: 12px;
+      }
+
+      .skill-row strong {
+        color: var(--ink);
+      }
+
+      .item {
+        margin-bottom: 8px;
+      }
+
+      .item:last-child {
+        margin-bottom: 0;
+      }
+
+      .item-head {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: space-between;
+        align-items: baseline;
+        gap: 8px;
+      }
+
+      .item-title {
+        font-weight: 700;
+        color: var(--ink);
+        font-size: 12.6px;
+      }
+
+      .item-links {
+        font-size: 11.4px;
+        font-weight: 500;
+        color: var(--ink-muted);
+      }
+
+      .item-sub {
+        font-size: 11.5px;
+        color: var(--ink-muted);
+        margin: 1px 0 3px;
+      }
+
+      ul {
+        margin: 2px 0 0;
+        padding-left: 16px;
+        color: var(--ink-secondary);
+      }
+
+      li {
+        margin-bottom: 2px;
+      }
+
+      @media (max-width: 640px) {
+        .sheet {
+          padding: 22px 18px;
+        }
+      }
+
+      @media print {
+        @page {
+          size: A4;
+          margin: 0.36in 0.42in;
+        }
+
+        body {
+          padding: 0;
+          background: #ffffff;
+          font-size: 11.2px;
+          line-height: 1.36;
+        }
+
+        .toolbar {
+          display: none !important;
+        }
+
+        .sheet {
+          max-width: 100%;
+          padding: 0;
+          border: none;
+          border-radius: 0;
+          box-shadow: none;
+        }
+
+        a {
+          color: var(--ink);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="toolbar">
+      <a href="/" class="btn">← Back to Portfolio</a>
+      <button type="button" class="btn btn-primary" onclick="window.print()">
+        Save as PDF / Print CV
+      </button>
+    </div>
+
+    <main class="sheet">
+      <header>
+        <div class="header-top">
+          <h1>Lucky Brian</h1>
+          <p class="role">Full-Stack Software Developer · Python, FastAPI &amp; React</p>
+        </div>
+        <div class="contact-line">
+          <span>Nairobi, Kenya (Open to Remote)</span>
+          <span class="sep">|</span>
+          <span>+254110565311</span>
+          <span class="sep">|</span>
+          <a href="mailto:wekesabrian224@gmail.com">wekesabrian224@gmail.com</a>
+          <span class="sep">|</span>
+          <a href="https://github.com/wekesabrian224-hash" target="_blank" rel="noreferrer">
+            github.com/wekesabrian224-hash
+          </a>
+          <span class="sep">|</span>
+          <a
+            href="https://www.linkedin.com/in/brian-wekesa-683533413/"
+            target="_blank"
+            rel="noreferrer"
+          >
+            linkedin.com/in/brian-wekesa-683533413
+          </a>
+        </div>
+      </header>
+
+      <section>
+        <h2>Summary</h2>
+        <p>
+          Full-Stack Software Developer and Moringa School graduate (May–Nov 2026) specializing in
+          <strong>Python, FastAPI, Flask, React, and PostgreSQL</strong>. Combines analytical rigor
+          from a <strong>B.Ed. Science (Mathematics &amp; Chemistry)</strong> with an
+          accessibility-first (<code>a11y</code>) engineering mindset from
+          <strong>Special Needs Education</strong> to deliver secure REST APIs, relational data
+          models, and responsive web applications in collaborative Git teams.
+        </p>
+      </section>
+
+      <section>
+        <h2>Technical Skills</h2>
+        <div class="skills-grid">
+          <div class="skill-row">
+            <strong>Backend &amp; APIs:</strong> Python, FastAPI, Flask, REST API Design, Pydantic, PyJWT, bcrypt, Uvicorn
+          </div>
+          <div class="skill-row">
+            <strong>Frontend &amp; UI:</strong> React, JavaScript (ES6+), TypeScript, Vite, Tailwind CSS, React Router, Axios, CesiumJS, PWA, Accessibility (a11y)
+          </div>
+          <div class="skill-row">
+            <strong>Databases:</strong> PostgreSQL, Supabase, SQLite, SQL, psycopg (Relational Schema Design &amp; Queries)
+          </div>
+          <div class="skill-row">
+            <strong>Tools &amp; Delivery:</strong> Git, GitHub (Branching &amp; PR Reviews), ESLint, Vercel, Render, Linux CLI, Agile Sprints
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>Engineering Projects &amp; Team Delivery</h2>
+
+        <div class="item">
+          <div class="item-head">
+            <span class="item-title">Anga360 — Flight Comparison &amp; Airport Pickup Platform</span>
+            <span class="item-links">
+              Team Capstone · 2026 ·
+              <a href="https://sdf-18-anga360.vercel.app/" target="_blank" rel="noreferrer">Live Demo</a> ·
+              <a href="https://github.com/Professor-Panic/SDF18-Anga360" target="_blank" rel="noreferrer">GitHub</a>
+            </span>
+          </div>
+          <div class="item-sub">
+            React 19, Vite, Tailwind CSS, CesiumJS, PWA, Python, FastAPI, PostgreSQL (Supabase), Vercel, Render
+          </div>
+          <ul>
+            <li>
+              Integrated the interactive <strong>CesiumJS 3D globe</strong> (<code>vite-plugin-cesium</code>) and configured <strong>PWA</strong> capabilities (<code>vite-plugin-pwa</code>) for installable mobile/desktop flight tracking.
+            </li>
+            <li>
+              Built user <strong>login and registration</strong> flows and contributed to <strong>Trip Linking</strong> features alongside Python FastAPI backend endpoints secured with <code>PyJWT</code> and <code>bcrypt</code> on Supabase PostgreSQL.
+            </li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <div class="item-head">
+            <span class="item-title">Junior Wallet — School Digital Money &amp; Financial Literacy Platform</span>
+            <span class="item-links">4-Person Team Build · 2026 (In Progress)</span>
+          </div>
+          <div class="item-sub">Python, FastAPI, React, JavaScript, PostgreSQL, REST APIs</div>
+          <ul>
+            <li>
+              Co-building a cashless digital wallet platform in a 4-developer team tailored for schools, enabling learners to manage allowances, track balances, and practice safe digital money workflows.
+            </li>
+            <li>
+              Designing predictable API validation and clean, beginner-friendly interfaces suited to student users and school administrators.
+            </li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <div class="item-head">
+            <span class="item-title">Soko-Wave (sokomarket) — Collaborative E-Commerce Storefront</span>
+            <span class="item-links">
+              Frontend Contributor · 2026 ·
+              <a href="https://github.com/coodewizard31/Soko-wave" target="_blank" rel="noreferrer">GitHub</a>
+            </span>
+          </div>
+          <div class="item-sub">React, Vite, JavaScript, HTML5, CSS3, Git/GitHub</div>
+          <ul>
+            <li>
+              Leading frontend UI implementation in React and Vite—structuring responsive storefront layouts, product browsing flows, and modular components across team pull-request reviews.
+            </li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <div class="item-head">
+            <span class="item-title">The Dungeon Remembers &amp; Python REST APIs</span>
+            <span class="item-links">
+              Solo Builds · 2026 ·
+              <a href="https://github.com/wekesabrian224-hash/python_dungeon" target="_blank" rel="noreferrer">Dungeon CLI</a> ·
+              <a href="https://github.com/wekesabrian224-hash?tab=repositories" target="_blank" rel="noreferrer">REST APIs</a>
+            </span>
+          </div>
+          <div class="item-sub">Python 3, Flask, FastAPI, SQL, JSON Persistence</div>
+          <ul>
+            <li>
+              Engineered a zero-dependency 5-level Python CLI RPG with a centralized <code>GameState</code> engine, weighted traits, and JSON save/load alongside CRUD APIs (<code>shop-api</code>, <code>inventory-system</code>, <code>workout-api</code>).
+            </li>
+          </ul>
+        </div>
+      </section>
+
+      <section>
+        <h2>Education &amp; Field Practicum</h2>
+
+        <div class="item">
+          <div class="item-head">
+            <span class="item-title">Moringa School — Certificate in Software Engineering (Full-Stack)</span>
+            <span class="item-links">May 26 – Nov 27, 2026 · Nairobi, Kenya</span>
+          </div>
+          <ul>
+            <li>
+              Completed intensive full-stack engineering training across 60+ repositories covering Python, FastAPI, Flask, React, relational databases, JWT auth, and daily agile sprints.
+            </li>
+          </ul>
+        </div>
+
+        <div class="item">
+          <div class="item-head">
+            <span class="item-title">
+              Machakos University — B.Ed. Science / Special Needs Education (Mathematics &amp; Chemistry)
+            </span>
+            <span class="item-links">2022 – 2026 (Pending Graduation) · Machakos, Kenya</span>
+          </div>
+          <ul>
+            <li>
+              Completed <strong>2nd-Year Practicum</strong> and <strong>3rd-Year Teaching Practice</strong>—delivering structured Mathematics &amp; Chemistry lessons, adapting materials for diverse learning needs, and building strong communication and accessibility-first design habits.
+            </li>
+          </ul>
+        </div>
+      </section>
+    </main>
+  </body>
+</html>
