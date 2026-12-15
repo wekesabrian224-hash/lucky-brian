@@ -1,7 +1,7 @@
 # Lucky Brian
 **Full-Stack Software Developer · Python, FastAPI & React**
 Nairobi, Kenya (Open to Remote) | +254110565311 | wekesabrian224@gmail.com
-[GitHub](https://github.com/wekesabrian224-hash) | [LinkedIn](https://www.linkedin.com/in/brian-wekesa-683533413/)
+[GitHub](https://github.com/wekesabrian224-hash) | [LinkedIn](https://www.linkedin.com/in/brian-wekesa-683533413/) | [lucky-brian.vercel.app](https://lucky-brian.vercel.app/)
 
 ---
 
