@@ -163,7 +163,7 @@ export const portfolioData: PortfolioData = {
         'Split the team codebase cleanly into main.py, game_state.py, utils.py, and five isolated level files (levels/level1.py–level5.py) so teammates could work in parallel.',
         'Coordinated via feature branches linked to Jira tickets (KAN-4, KAN-6) from the team repo (victoraseno-coder/Dungeon_master) with JSON save/resume support.',
       ],
-      repoUrl: 'https://github.com/wekesabrian224-hash/python_dungeon',
+      repoUrl: 'https://github.com/victoraseno-coder/Dungeon_master',
     },
   ],
 
