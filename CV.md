@@ -1,12 +1,12 @@
 # Lucky Brian
-**Full-Stack Software Developer · Python, FastAPI & React**
+**Full-Stack Software Engineer · Python, FastAPI & React**
 Nairobi, Kenya (Open to Remote) | +254110565311 | wekesabrian224@gmail.com
 [GitHub](https://github.com/wekesabrian224-hash) | [LinkedIn](https://www.linkedin.com/in/brian-wekesa-683533413/) | [lucky-brian.vercel.app](https://lucky-brian.vercel.app/)
 
 ---
 
 ## Summary
-Full-Stack Software Developer and **Moringa School** graduate (May–Nov 2026) specializing in **Python, FastAPI, Flask, React, and PostgreSQL**. Combines analytical rigor from a **B.Ed. Science (Mathematics & Chemistry)** with an accessibility-first (`a11y`) engineering mindset from **Special Needs Education** to deliver secure REST APIs, relational data models, and responsive web applications in collaborative Git teams.
+Full-Stack Software Engineer and **Moringa School** graduate (May–Nov 2026) specializing in **Python, FastAPI, Flask, React, and PostgreSQL**. Combines analytical rigor from a **B.Ed. Science (Mathematics & Chemistry)** with an accessibility-first (`a11y`) engineering mindset from **Special Needs Education** to deliver secure REST APIs, relational data models, and responsive web applications in collaborative Git teams.
 
 ---
 

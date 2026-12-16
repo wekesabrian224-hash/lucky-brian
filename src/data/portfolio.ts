@@ -7,11 +7,11 @@ export const portfolioData: PortfolioData = {
   profile: {
     name: 'Lucky Brian',
     handle: 'LuckyBrian.dev',
-    role: 'Full-Stack Developer',
+    role: 'Full-Stack Software Engineer',
     location: 'Nairobi, Kenya (Open to Remote)',
     timezone: 'UTC+3',
     availability: 'Open to Junior Full-Stack Roles & Internships',
-    headline: "I'm a Nairobi-based full-stack developer who builds with Python, FastAPI, React, and PostgreSQL.",
+    headline: "I'm a Nairobi-based full-stack software engineer who builds with Python, FastAPI, React, and PostgreSQL.",
     bio: 'Fresh out of Moringa School after completing a B.Ed. in Mathematics, Chemistry, and Special Needs Education at Machakos University. I like solving everyday problems with clear backend APIs and interfaces that anyone can use comfortably.',
     secondaryBio:
       'Outside of writing code, teaching practice taught me patience, how to listen closely, and how to break complicated ideas down into simple steps for teammates and users.',
