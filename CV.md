@@ -35,9 +35,9 @@ Full-Stack Software Developer and **Moringa School** graduate (May–Nov 2026) s
 `React`, `Vite`, `JavaScript`, `HTML5`, `CSS3`, `Git/GitHub` | [GitHub](https://github.com/coodewizard31/Soko-wave)
 - Leading frontend UI implementation in React and Vite—structuring responsive storefront layouts, product browsing flows, and modular components across team pull-request reviews.
 
-### Dungeon-Master (`The Dungeon Remembers`) & Python REST APIs *(Team CLI & Backend Builds · 2026)*
-`Python 3`, `Flask`, `FastAPI`, `SQL`, `JSON Persistence`, `Git / Jira` | [Dungeon-Master](https://github.com/victoraseno-coder/Dungeon_master) | [REST APIs](https://github.com/wekesabrian224-hash?tab=repositories)
-- Co-built the 5-level Python CLI RPG **Dungeon-Master** in a team using Jira-tracked Git branches, a shared `GameState` engine, and JSON save/load alongside Python CRUD APIs (`shop-api`, `inventory-system`, `workout-api`).
+### Dungeon-Master & Python REST APIs *(Team CLI & Backend Builds · 2026)*
+`Python 3`, `Flask`, `FastAPI`, `SQL`, `JSON Persistence`, `Git / Jira` | [Dungeon-Master](https://github.com/AsenoAchieng/Dungeon_master_game) | [REST APIs](https://github.com/wekesabrian224-hash?tab=repositories)
+- Co-built the Python CLI RPG **Dungeon-Master** (Jira branch `KAN-7`, Level 1 & `main.py` wiring, `savegame.json` persistence, PR conflict resolution) alongside Python CRUD APIs (`shop-api`, `inventory-system`, `workout-api`).
 
 ---
 
