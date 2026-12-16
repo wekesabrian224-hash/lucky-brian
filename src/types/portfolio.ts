@@ -11,6 +11,11 @@ export interface HeroStat {
   label: string;
 }
 
+export interface ProfileSnapshotItem {
+  label: string;
+  value: string;
+}
+
 export interface ProfileData {
   name: string;
   handle: string;
@@ -26,16 +31,24 @@ export interface ProfileData {
   avatarAlt?: string;
   avatarBadge?: string;
   resumeUrl: string;
+  snapshot: ProfileSnapshotItem[];
   stats: HeroStat[];
   socials: SocialLink[];
 }
 
-export interface ProjectPreview {
-  kind: 'browser' | 'terminal';
-  header: string;
-  badge: string;
-  badgeTone?: 'ok' | 'accent' | 'warm';
-  lines: { left: string; right?: string }[];
+export interface StrengthValueItem {
+  id: string;
+  tag: string;
+  title: string;
+  description: string;
+}
+
+export interface ValuesData {
+  title: string;
+  subtitle: string;
+  storyTitle: string;
+  storyParagraphs: string[];
+  items: StrengthValueItem[];
 }
 
 export interface ProjectItem {
@@ -45,10 +58,10 @@ export interface ProjectItem {
   category: Exclude<ProjectCategory, 'All'>;
   year: string;
   summary: string;
+  myContribution: string;
   impact: string;
   stack: string[];
   architectureHighlights: string[];
-  preview?: ProjectPreview;
   liveUrl?: string;
   repoUrl?: string;
   featured?: boolean;
@@ -90,6 +103,7 @@ export interface ContactConfig {
 
 export interface PortfolioData {
   profile: ProfileData;
+  values: ValuesData;
   projects: ProjectItem[];
   skillCategories: SkillCategory[];
   experience: ExperienceItem[];

@@ -14,9 +14,10 @@ interface NavbarProps {
 
 const NAV_ITEMS = [
   { id: 'about', label: 'About', href: '#about' },
+  { id: 'values', label: 'Strengths', href: '#values' },
   { id: 'projects', label: 'Projects', href: '#projects' },
   { id: 'skills', label: 'Skills', href: '#skills' },
-  { id: 'experience', label: 'Experience', href: '#experience' },
+  { id: 'experience', label: 'Background', href: '#experience' },
   { id: 'contact', label: 'Contact', href: '#contact' },
 ];
 
@@ -112,6 +113,15 @@ export function Navbar({
             {item.label}
           </a>
         ))}
+        <a
+          href="/cv.html"
+          target="_blank"
+          rel="noreferrer"
+          className="nav-link"
+          onClick={() => setMenuOpen(false)}
+        >
+          View / Save CV ↗
+        </a>
       </nav>
     </header>
   );

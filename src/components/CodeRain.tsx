@@ -45,13 +45,13 @@ function createParticle(width: number, height: number, randomY: boolean): CodePa
     x: Math.random() * width,
     y: randomY ? Math.random() * height : -20,
     token: CODE_TOKENS[Math.floor(Math.random() * CODE_TOKENS.length)],
-    size: 11 + Math.floor(Math.random() * 4),
-    speedY: 20 + Math.random() * 30,
-    driftAmplitude: 3 + Math.random() * 6,
+    size: 11 + Math.floor(Math.random() * 3),
+    speedY: 16 + Math.random() * 24,
+    driftAmplitude: 2 + Math.random() * 5,
     driftPhase: Math.random() * Math.PI * 2,
-    driftSpeed: 0.4 + Math.random() * 0.7,
-    opacity: 0.12 + Math.random() * 0.18,
-    accent: Math.random() < 0.35,
+    driftSpeed: 0.4 + Math.random() * 0.6,
+    opacity: 0.07 + Math.random() * 0.1,
+    accent: Math.random() < 0.3,
   };
 }
 

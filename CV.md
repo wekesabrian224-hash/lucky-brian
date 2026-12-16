@@ -35,9 +35,9 @@ Full-Stack Software Developer and **Moringa School** graduate (May–Nov 2026) s
 `React`, `Vite`, `JavaScript`, `HTML5`, `CSS3`, `Git/GitHub` | [GitHub](https://github.com/coodewizard31/Soko-wave)
 - Leading frontend UI implementation in React and Vite—structuring responsive storefront layouts, product browsing flows, and modular components across team pull-request reviews.
 
-### The Dungeon Remembers & Python REST APIs *(Solo Builds · 2026)*
-`Python 3`, `Flask`, `FastAPI`, `SQL`, `JSON Persistence` | [Dungeon CLI](https://github.com/wekesabrian224-hash/python_dungeon) | [REST APIs](https://github.com/wekesabrian224-hash?tab=repositories)
-- Engineered a zero-dependency 5-level Python CLI RPG with a centralized `GameState` model, weighted traits, and JSON save/load alongside CRUD APIs (`shop-api`, `inventory-system`, `workout-api`).
+### Dungeon-Master (`The Dungeon Remembers`) & Python REST APIs *(Team CLI & Backend Builds · 2026)*
+`Python 3`, `Flask`, `FastAPI`, `SQL`, `JSON Persistence`, `Git / Jira` | [Dungeon-Master](https://github.com/wekesabrian224-hash/python_dungeon) | [REST APIs](https://github.com/wekesabrian224-hash?tab=repositories)
+- Co-built the 5-level Python CLI RPG **Dungeon-Master** in a team using Jira-tracked Git branches, a shared `GameState` engine, and JSON save/load alongside Python CRUD APIs (`shop-api`, `inventory-system`, `workout-api`).
 
 ---
 

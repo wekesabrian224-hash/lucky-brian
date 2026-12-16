@@ -9,10 +9,10 @@ export function SkillsSection({ categories }: SkillsSectionProps) {
     <section id="skills" className="section skills-section">
       <div className="container">
         <div className="section-header">
-          <span className="section-kicker">// Tech Matrix</span>
-          <h2 className="section-title">Full-stack toolkit &amp; core competencies</h2>
+          <span className="section-kicker">Tech Stack</span>
+          <h2 className="section-title">Tools I use to build &amp; ship</h2>
           <p className="section-subtitle">
-            Technologies I build with across client interfaces, REST APIs, relational data modeling, and cloud deployment.
+            The languages, frameworks, and databases I rely on across my projects.
           </p>
         </div>
 

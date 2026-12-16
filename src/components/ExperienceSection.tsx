@@ -10,10 +10,10 @@ export function ExperienceSection({ items }: ExperienceSectionProps) {
     <section id="experience" className="section">
       <div className="container">
         <div className="section-header">
-          <span className="section-kicker">// Education &amp; Experience</span>
-          <h2 className="section-title">Training, team builds &amp; engineering journey</h2>
+          <span className="section-kicker">Background</span>
+          <h2 className="section-title">Education, teaching practice &amp; team builds</h2>
           <p className="section-subtitle">
-            Formal software engineering training at Moringa School alongside collaborative team builds and independent backend projects.
+            Where I learned software engineering, practiced teaching, and collaborated with other developers.
           </p>
         </div>
 

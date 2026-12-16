@@ -5,15 +5,17 @@ import { ContactSection } from './components/ContactSection';
 import { ExperienceSection } from './components/ExperienceSection';
 import { Footer } from './components/Footer';
 import { HeroSection } from './components/HeroSection';
+import { MobileQuickNav } from './components/MobileQuickNav';
 import { Navbar } from './components/Navbar';
 import { ProjectsSection } from './components/ProjectsSection';
 import { SkillsSection } from './components/SkillsSection';
+import { ValuesSection } from './components/ValuesSection';
 import { portfolioData } from './data/portfolio';
 import { useActiveSection } from './hooks/useActiveSection';
 import { useScrollReveal } from './hooks/useScrollReveal';
 import { useTheme } from './hooks/useTheme';
 
-const SECTION_IDS = ['about', 'projects', 'skills', 'experience', 'contact'] as const;
+const SECTION_IDS = ['about', 'values', 'projects', 'skills', 'experience', 'contact'] as const;
 const CODE_RAIN_STORAGE_KEY = 'portfolio-code-rain';
 
 function getInitialCodeRain(): boolean {
@@ -85,6 +87,7 @@ export function App() {
 
       <main id="main-content">
         <HeroSection profile={portfolioData.profile} />
+        <ValuesSection values={portfolioData.values} />
         <ProjectsSection projects={portfolioData.projects} />
         <SkillsSection categories={portfolioData.skillCategories} />
         <ExperienceSection items={portfolioData.experience} />
@@ -95,6 +98,8 @@ export function App() {
       </main>
 
       <Footer name={portfolioData.profile.name} />
+
+      <MobileQuickNav activeSection={activeSection} />
 
       <CommandPalette
         open={commandPaletteOpen}

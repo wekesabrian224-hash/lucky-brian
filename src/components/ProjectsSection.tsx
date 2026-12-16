@@ -34,10 +34,10 @@ export function ProjectsSection({ projects }: ProjectsSectionProps) {
     <section id="projects" className="section">
       <div className="container">
         <div className="section-header">
-          <span className="section-kicker">// Featured Work</span>
-          <h2 className="section-title">Production systems &amp; full-stack builds</h2>
+          <span className="section-kicker">Projects</span>
+          <h2 className="section-title">Things I&apos;ve built &amp; shipped</h2>
           <p className="section-subtitle">
-            Selected projects highlighting system boundaries, data modeling, real-time UX, and measurable production outcomes.
+            Capstone teamwork, group builds, and solo Python projects—showing both how they work and the specific parts I built.
           </p>
         </div>
 
@@ -67,48 +67,12 @@ export function ProjectsSection({ projects }: ProjectsSectionProps) {
 
                 <h3 className="project-title">{project.title}</h3>
                 <p className="project-tagline">{project.tagline}</p>
-
-                {project.preview && (
-                  <div className="project-preview" aria-hidden="true">
-                    <div className="preview-chrome">
-                      <span className="preview-chrome-dots">
-                        <span />
-                        <span />
-                        <span />
-                      </span>
-                      <span>{project.preview.header}</span>
-                      <span
-                        className={`preview-pill ${
-                          project.preview.badgeTone && project.preview.badgeTone !== 'ok'
-                            ? project.preview.badgeTone
-                            : ''
-                        }`}
-                      >
-                        {project.preview.badge}
-                      </span>
-                    </div>
-
-                    <div className="preview-body">
-                      {project.preview.lines.map((line, index) => (
-                        <div
-                          key={line.left}
-                          className={
-                            project.preview?.kind === 'terminal'
-                              ? `preview-terminal ${
-                                  index === 0 ? 'preview-terminal-cmd' : ''
-                                }`
-                              : 'preview-row'
-                          }
-                        >
-                          <span>{line.left}</span>
-                          {line.right && <span>{line.right}</span>}
-                        </div>
-                      ))}
-                    </div>
-                  </div>
-                )}
-
                 <p className="project-summary">{project.summary}</p>
+
+                <div className="contribution-box">
+                  <span className="contribution-label">My contribution</span>
+                  <span className="contribution-text">{project.myContribution}</span>
+                </div>
 
                 <div className="project-impact">
                   <span>{project.impact}</span>
@@ -130,7 +94,7 @@ export function ProjectsSection({ projects }: ProjectsSectionProps) {
                   onClick={() => setActiveProject(project)}
                 >
                   <LayersIcon />
-                  <span>Architecture Notes</span>
+                  <span>How it was built</span>
                 </button>
 
                 <div className="project-links">
@@ -183,7 +147,7 @@ export function ProjectsSection({ projects }: ProjectsSectionProps) {
                 type="button"
                 className="icon-btn"
                 onClick={() => setActiveProject(null)}
-                aria-label="Close architecture notes"
+                aria-label="Close project notes"
               >
                 <CloseIcon />
               </button>
@@ -191,8 +155,13 @@ export function ProjectsSection({ projects }: ProjectsSectionProps) {
 
             <p className="project-summary">{activeProject.summary}</p>
 
+            <div className="contribution-box" style={{ marginBottom: 16 }}>
+              <span className="contribution-label">My contribution</span>
+              <span className="contribution-text">{activeProject.myContribution}</span>
+            </div>
+
             <h4 style={{ margin: '18px 0 10px', fontSize: '0.95rem' }}>
-              Key Architecture &amp; Engineering Decisions
+              Technical Notes &amp; Decisions
             </h4>
             <ul className="modal-list">
               {activeProject.architectureHighlights.map((point) => (

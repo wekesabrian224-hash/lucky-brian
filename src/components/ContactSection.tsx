@@ -62,7 +62,7 @@ export function ContactSection({ profile, contact }: ContactSectionProps) {
     <section id="contact" className="section">
       <div className="container">
         <div className="section-header">
-          <span className="section-kicker">// Contact</span>
+          <span className="section-kicker">Contact</span>
           <h2 className="section-title">{contact.heading}</h2>
           <p className="section-subtitle">{contact.subheading}</p>
         </div>

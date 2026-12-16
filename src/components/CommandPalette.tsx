@@ -52,6 +52,13 @@ export function CommandPalette({
         run: () => scrollTo('about'),
       },
       {
+        id: 'nav-values',
+        label: 'Go to Strengths & Values',
+        group: 'Navigate',
+        keywords: 'values strengths story teaching accessibility special needs',
+        run: () => scrollTo('values'),
+      },
+      {
         id: 'nav-projects',
         label: 'Go to Featured Projects',
         group: 'Navigate',

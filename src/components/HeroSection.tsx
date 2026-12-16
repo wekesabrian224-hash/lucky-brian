@@ -29,7 +29,8 @@ export function HeroSection({ profile }: HeroSectionProps) {
           </div>
 
           <h1 className="hero-title">
-            {profile.name} — <span className="hero-accent">{profile.role}</span>
+            Hi, I&apos;m {profile.name} —{' '}
+            <span className="hero-accent">{profile.role}</span>
           </h1>
 
           <p className="hero-bio">
@@ -39,7 +40,7 @@ export function HeroSection({ profile }: HeroSectionProps) {
 
           <div className="hero-cta">
             <a href="#projects" className="btn btn-primary">
-              Explore Projects
+              See My Work
             </a>
             <a href="#contact" className="btn btn-secondary">
               Get in Touch
@@ -87,16 +88,7 @@ export function HeroSection({ profile }: HeroSectionProps) {
           </div>
         </div>
 
-        <aside className="hero-panel" aria-label="Engineering overview">
-          <div className="panel-topbar">
-            <div className="window-dots" aria-hidden="true">
-              <span />
-              <span />
-              <span />
-            </div>
-            <span className="panel-filename">engineer.config.ts</span>
-          </div>
-
+        <aside className="hero-panel" aria-label="Profile overview">
           <div className="panel-body">
             {profile.avatarUrl && (
               <div className="hero-portrait-frame">
@@ -119,19 +111,14 @@ export function HeroSection({ profile }: HeroSectionProps) {
               </div>
             )}
 
-            <pre className="code-block">
-              <code>
-                <span className="code-key">export const</span> engineer = {'{\n'}
-                {'  '}location: <span className="code-str">'{profile.location}'</span>,{'\n'}
-                {'  '}timezone: <span className="code-str">'{profile.timezone}'</span>,{'\n'}
-                {'  '}coreStack: [<span className="code-str">'Python'</span>,{' '}
-                <span className="code-str">'FastAPI'</span>, <span className="code-str">'React'</span>,{' '}
-                <span className="code-str">'JavaScript'</span>,{' '}
-                <span className="code-str">'PostgreSQL'</span>],{'\n'}
-                {'  '}focus: <span className="code-str">'APIs, databases &amp; clean UI'</span>,{'\n'}
-                {'};'}
-              </code>
-            </pre>
+            <dl className="snapshot-list">
+              {profile.snapshot.map((item) => (
+                <div key={item.label} className="snapshot-row">
+                  <dt className="snapshot-label">{item.label}</dt>
+                  <dd className="snapshot-value">{item.value}</dd>
+                </div>
+              ))}
+            </dl>
 
             <div className="stats-grid">
               {profile.stats.map((stat) => (
