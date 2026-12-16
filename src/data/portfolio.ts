@@ -28,7 +28,7 @@ export const portfolioData: PortfolioData = {
     stats: [
       { value: 'Moringa', label: 'SWE Grad (May–Nov 2026)' },
       { value: 'Machakos', label: 'B.Ed. Math, Chem & SNE' },
-      { value: '4 Builds', label: 'Team & Solo Projects' },
+      { value: '70+ Repos', label: 'Active GitHub Builder' },
       { value: 'Remote OK', label: 'Nairobi · Full-Time / Intern' },
     ],
     socials: [
