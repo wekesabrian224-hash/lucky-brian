@@ -35,7 +35,7 @@ export const portfolioData: PortfolioData = {
       { label: 'GitHub', href: 'https://github.com/wekesabrian224-hash', platform: 'github' },
       {
         label: 'LinkedIn',
-        href: 'https://www.linkedin.com/in/brian-wekesa-683533413/',
+        href: 'https://www.linkedin.com/in/lucky-brian/',
         platform: 'linkedin',
       },
     ],

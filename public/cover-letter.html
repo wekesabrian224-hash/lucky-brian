@@ -1,0 +1,412 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Lucky Brian — Cover Letter</title>
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --ink: #0f172a;
+        --ink-secondary: #334155;
+        --ink-muted: #64748b;
+        --accent: #0369a1;
+        --border: #cbd5e1;
+        --bg-page: #eef2f6;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      body {
+        margin: 0;
+        padding: 20px 16px 40px;
+        font-family: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+        color: var(--ink);
+        background: var(--bg-page);
+        line-height: 1.52;
+        font-size: 13px;
+      }
+
+      a {
+        color: var(--accent);
+        text-decoration: none;
+      }
+
+      a:hover {
+        text-decoration: underline;
+      }
+
+      .toolbar {
+        max-width: 816px;
+        margin: 0 auto 14px;
+        padding: 14px 16px;
+        background: #ffffff;
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        display: grid;
+        gap: 10px;
+      }
+
+      .toolbar-fields {
+        display: grid;
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+        gap: 10px;
+      }
+
+      .toolbar-field {
+        display: grid;
+        gap: 4px;
+      }
+
+      .toolbar-field label {
+        font-size: 11px;
+        font-weight: 600;
+        color: var(--ink-muted);
+        text-transform: uppercase;
+        letter-spacing: 0.04em;
+      }
+
+      .toolbar-field input {
+        padding: 7px 10px;
+        border: 1px solid var(--border);
+        border-radius: 6px;
+        font: inherit;
+        font-size: 12.5px;
+        color: var(--ink);
+      }
+
+      .toolbar-actions {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 10px;
+        flex-wrap: wrap;
+      }
+
+      .btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 6px;
+        padding: 7px 13px;
+        border-radius: 7px;
+        font-size: 12.5px;
+        font-weight: 600;
+        cursor: pointer;
+        border: 1px solid var(--border);
+        background: #ffffff;
+        color: var(--ink);
+      }
+
+      .btn-primary {
+        background: var(--accent);
+        border-color: var(--accent);
+        color: #ffffff;
+      }
+
+      .sheet {
+        max-width: 816px;
+        margin: 0 auto;
+        padding: 40px 44px;
+        background: #ffffff;
+        border: 1px solid var(--border);
+        border-radius: 8px;
+        box-shadow: 0 12px 28px -16px rgba(15, 23, 42, 0.18);
+      }
+
+      header {
+        border-bottom: 1.5px solid var(--ink);
+        padding-bottom: 10px;
+        margin-bottom: 20px;
+      }
+
+      .header-top {
+        display: flex;
+        flex-wrap: wrap;
+        align-items: baseline;
+        justify-content: space-between;
+        gap: 8px;
+      }
+
+      h1 {
+        margin: 0;
+        font-size: 23.5px;
+        font-weight: 700;
+        letter-spacing: -0.02em;
+      }
+
+      .role {
+        margin: 0;
+        font-size: 13.2px;
+        font-weight: 600;
+        color: var(--accent);
+      }
+
+      .contact-line {
+        margin-top: 6px;
+        display: flex;
+        flex-wrap: wrap;
+        gap: 4px 9px;
+        font-size: 11.6px;
+        color: var(--ink-secondary);
+      }
+
+      .sep {
+        color: var(--ink-muted);
+      }
+
+      .meta-block {
+        margin-bottom: 18px;
+        color: var(--ink-secondary);
+        font-size: 12.6px;
+      }
+
+      .meta-block p {
+        margin: 0 0 2px;
+      }
+
+      .subject {
+        margin: 0 0 14px;
+        font-weight: 700;
+        color: var(--ink);
+      }
+
+      .letter-body p {
+        margin: 0 0 12px;
+        color: var(--ink-secondary);
+      }
+
+      .letter-body ul {
+        margin: 0 0 14px;
+        padding-left: 18px;
+        color: var(--ink-secondary);
+      }
+
+      .letter-body li {
+        margin-bottom: 6px;
+      }
+
+      .signoff {
+        margin-top: 20px;
+        color: var(--ink);
+      }
+
+      .signoff p {
+        margin: 0 0 3px;
+      }
+
+      @media (max-width: 640px) {
+        .toolbar-fields {
+          grid-template-columns: 1fr;
+        }
+
+        .sheet {
+          padding: 24px 20px;
+        }
+      }
+
+      @media print {
+        @page {
+          size: A4;
+          margin: 0.45in 0.5in;
+        }
+
+        body {
+          padding: 0;
+          background: #ffffff;
+          font-size: 12px;
+          line-height: 1.48;
+        }
+
+        .toolbar {
+          display: none !important;
+        }
+
+        .sheet {
+          max-width: 100%;
+          padding: 0;
+          border: none;
+          border-radius: 0;
+          box-shadow: none;
+        }
+
+        a {
+          color: var(--ink);
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="toolbar">
+      <div class="toolbar-fields">
+        <div class="toolbar-field">
+          <label for="input-company">Company Name</label>
+          <input id="input-company" type="text" placeholder="e.g. Safaricom PLC" />
+        </div>
+        <div class="toolbar-field">
+          <label for="input-role">Target Role</label>
+          <input id="input-role" type="text" placeholder="Junior Full-Stack Software Engineer" />
+        </div>
+        <div class="toolbar-field">
+          <label for="input-manager">Recipient</label>
+          <input id="input-manager" type="text" placeholder="Hiring Team" />
+        </div>
+      </div>
+      <div class="toolbar-actions">
+        <div style="display: flex; gap: 8px; flex-wrap: wrap;">
+          <a href="/" class="btn">← Back to Portfolio</a>
+          <a href="/cv.html" class="btn">View CV</a>
+        </div>
+        <button type="button" class="btn btn-primary" onclick="window.print()">
+          Save as PDF / Print Letter
+        </button>
+      </div>
+    </div>
+
+    <main class="sheet">
+      <header>
+        <div class="header-top">
+          <h1>Lucky Brian</h1>
+          <p class="role">Full-Stack Software Engineer · Python, FastAPI &amp; React</p>
+        </div>
+        <div class="contact-line">
+          <span>Nairobi, Kenya (Open to Remote)</span>
+          <span class="sep">|</span>
+          <span>+254110565311</span>
+          <span class="sep">|</span>
+          <a href="mailto:wekesabrian224@gmail.com">wekesabrian224@gmail.com</a>
+          <span class="sep">|</span>
+          <a href="https://lucky-brian.vercel.app/" target="_blank" rel="noreferrer">
+            lucky-brian.vercel.app
+          </a>
+          <span class="sep">|</span>
+          <a href="https://github.com/wekesabrian224-hash" target="_blank" rel="noreferrer">
+            GitHub
+          </a>
+          <span class="sep">|</span>
+          <a
+            href="https://www.linkedin.com/in/lucky-brian/"
+            target="_blank"
+            rel="noreferrer"
+          >
+            LinkedIn
+          </a>
+        </div>
+      </header>
+
+      <div class="meta-block">
+        <p id="letter-date"></p>
+        <p><strong class="js-manager">Hiring Team</strong></p>
+        <p class="js-company">[Company Name]</p>
+      </div>
+
+      <p class="subject">
+        Re: Application for <span class="js-role">Junior Full-Stack Software Engineer</span>
+      </p>
+
+      <div class="letter-body">
+        <p>Dear <span class="js-manager">Hiring Team</span>,</p>
+
+        <p>
+          I am writing to apply for the
+          <strong class="js-role">Junior Full-Stack Software Engineer</strong> position at
+          <strong class="js-company">[Company Name]</strong>. As a
+          <strong>Moringa School Software Engineering graduate (May–Nov 2026)</strong> completing a
+          <strong>B.Ed. Science in Mathematics, Chemistry, and Special Needs Education</strong> at
+          Machakos University, I bring practical full-stack skills across
+          <strong>Python, FastAPI, Flask, React, and PostgreSQL</strong> alongside strong
+          communication and an accessibility-first engineering mindset.
+        </p>
+
+        <p>
+          During my training and collaborative builds, I focused on shipping end-to-end features
+          within real Git workflows:
+        </p>
+
+        <ul>
+          <li>
+            <strong>Anga360 (Team Capstone — React, FastAPI, Supabase PostgreSQL):</strong>
+            Co-built a flight comparison and airport pickup coordination platform
+            (<code>sdf-18-anga360.vercel.app</code>). I integrated the interactive
+            <strong>CesiumJS 3D globe</strong>, configured <strong>PWA</strong> support, built
+            <strong>login and registration</strong> flows, and contributed to
+            <strong>Trip Linking</strong> features and <strong>FastAPI</strong> backend routes
+            secured with <code>PyJWT</code> and <code>bcrypt</code>.
+          </li>
+          <li>
+            <strong>Junior Wallet (4-Developer Team — Python, FastAPI, React, PostgreSQL):</strong>
+            Co-building a cashless digital money platform tailored for school learners, focusing on
+            safe workflows, clear interface states, and validated transactions.
+          </li>
+          <li>
+            <strong>Soko-Wave &amp; Dungeon-Master (Team Engineering):</strong>
+            Leading React and Vite frontend UI development on an online storefront
+            (<code>Soko-Wave</code>), and contributed Level 1 (<code>KAN-7</code>),
+            <code>main.py</code> wiring, and merge-conflict resolution in a team Python CLI game
+            (<code>Dungeon-Master</code>).
+          </li>
+        </ul>
+
+        <p>
+          What differentiates me as an early-career engineer is my background in
+          <strong>Science and Special Needs Education</strong>. Mathematics and Chemistry trained me
+          to debug calmly by isolating variables across APIs and database queries. My 2nd-year
+          practicum and 3rd-year teaching practice taught me how to explain technical ideas
+          clearly, accept feedback openly, and design software interfaces that remain clear and
+          accessible for diverse users.
+        </p>
+
+        <p>
+          I am eager to learn from experienced engineers, take dependable ownership of the features
+          I am assigned, and contribute meaningfully to
+          <span class="js-company">[Company Name]</span>. Thank you for your time and
+          consideration—I would welcome the opportunity to discuss how I can add value to your team.
+        </p>
+
+        <div class="signoff">
+          <p>Sincerely,</p>
+          <p style="margin-top: 12px;"><strong>Lucky Brian</strong></p>
+          <p style="font-size: 11.8px; color: var(--ink-muted);">
+            Portfolio: https://lucky-brian.vercel.app/ · +254110565311
+          </p>
+        </div>
+      </div>
+    </main>
+
+    <script>
+      (function () {
+        var dateEl = document.getElementById('letter-date');
+        if (dateEl) {
+          dateEl.textContent = new Date().toLocaleDateString('en-US', {
+            year: 'numeric',
+            month: 'long',
+            day: 'numeric',
+          });
+        }
+
+        function bind(inputId, selector, fallback) {
+          var input = document.getElementById(inputId);
+          if (!input) return;
+          input.addEventListener('input', function () {
+            var val = input.value.trim() || fallback;
+            var nodes = document.querySelectorAll(selector);
+            for (var i = 0; i < nodes.length; i += 1) {
+              nodes[i].textContent = val;
+            }
+          });
+        }
+
+        bind('input-company', '.js-company', '[Company Name]');
+        bind('input-role', '.js-role', 'Junior Full-Stack Software Engineer');
+        bind('input-manager', '.js-manager', 'Hiring Team');
+      })();
+    </script>
+  </body>
+</html>

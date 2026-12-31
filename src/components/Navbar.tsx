@@ -1,4 +1,4 @@
-import { useState } from 'react';
+import { useEffect, useState } from 'react';
 import type { Theme } from '../hooks/useTheme';
 import { CloseIcon, MenuIcon, MoonIcon, SearchIcon, SunIcon, TerminalIcon } from './Icons';
 
@@ -32,10 +32,24 @@ export function Navbar({
 }: NavbarProps) {
   const [menuOpen, setMenuOpen] = useState(false);
 
+  useEffect(() => {
+    if (!menuOpen) return;
+    const onKeyDown = (event: KeyboardEvent) => {
+      if (event.key === 'Escape') setMenuOpen(false);
+    };
+    window.addEventListener('keydown', onKeyDown);
+    return () => window.removeEventListener('keydown', onKeyDown);
+  }, [menuOpen]);
+
   return (
     <header className="navbar">
       <div className="container navbar-inner">
-        <a href="#about" className="brand" aria-label="Scroll to top">
+        <a
+          href="#about"
+          className="brand"
+          aria-label="Scroll to top"
+          onClick={() => setMenuOpen(false)}
+        >
           <span className="brand-mark">&lt;/&gt;</span>
           <span>{handle}</span>
         </a>

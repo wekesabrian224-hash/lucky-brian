@@ -7,6 +7,7 @@ const MOBILE_TABS = [
   { id: 'values', label: 'Values' },
   { id: 'projects', label: 'Projects' },
   { id: 'skills', label: 'Skills' },
+  { id: 'experience', label: 'History' },
   { id: 'contact', label: 'Contact' },
 ];
 
@@ -14,9 +15,7 @@ export function MobileQuickNav({ activeSection }: MobileQuickNavProps) {
   return (
     <nav className="mobile-bottom-nav" aria-label="Quick section navigation">
       {MOBILE_TABS.map((tab) => {
-        const isActive =
-          activeSection === tab.id ||
-          (tab.id === 'skills' && activeSection === 'experience');
+        const isActive = activeSection === tab.id;
         return (
           <a
             key={tab.id}

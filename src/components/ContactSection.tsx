@@ -108,8 +108,8 @@ export function ContactSection({ profile, contact }: ContactSectionProps) {
                   key={social.label}
                   href={social.href}
                   target="_blank"
-                  rel="noreferrer"
-                  className="text-link"
+                  rel="noopener noreferrer"
+                  className="social-link"
                 >
                   <span>{social.label}</span>
                   <ArrowUpRightIcon />

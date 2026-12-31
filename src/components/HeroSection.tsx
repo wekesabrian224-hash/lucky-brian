@@ -78,7 +78,7 @@ export function HeroSection({ profile }: HeroSectionProps) {
                 key={social.label}
                 href={social.href}
                 target="_blank"
-                rel="noreferrer"
+                rel="noopener noreferrer"
                 className="social-link"
               >
                 {renderSocialIcon(social.platform)}
