@@ -45,13 +45,13 @@ function createParticle(width: number, height: number, randomY: boolean): CodePa
     x: Math.random() * width,
     y: randomY ? Math.random() * height : -20,
     token: CODE_TOKENS[Math.floor(Math.random() * CODE_TOKENS.length)],
-    size: 11 + Math.floor(Math.random() * 3),
+    size: 12 + Math.floor(Math.random() * 4),
     speedY: 16 + Math.random() * 24,
     driftAmplitude: 2 + Math.random() * 5,
     driftPhase: Math.random() * Math.PI * 2,
     driftSpeed: 0.4 + Math.random() * 0.6,
-    opacity: 0.07 + Math.random() * 0.1,
-    accent: Math.random() < 0.3,
+    opacity: 0.16 + Math.random() * 0.18,
+    accent: Math.random() < 0.35,
   };
 }
 
@@ -106,9 +106,9 @@ export function CodeRain({ enabled, theme }: CodeRainProps) {
     resize();
     window.addEventListener('resize', resize);
 
-    const accentRgb = theme === 'dark' ? '56, 189, 248' : '2, 132, 199';
-    const mutedRgb = theme === 'dark' ? '148, 163, 184' : '71, 85, 105';
-    const opacityScale = theme === 'dark' ? 1 : 0.78;
+    const accentRgb = theme === 'dark' ? '56, 189, 248' : '245, 158, 11';
+    const mutedRgb = theme === 'dark' ? '148, 163, 184' : '200, 173, 150';
+    const opacityScale = 1;
 
     const render = (now: number) => {
       const dt = Math.min((now - lastTime) / 1000, 0.05);

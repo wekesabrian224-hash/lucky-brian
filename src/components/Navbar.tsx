@@ -95,8 +95,8 @@ export function Navbar({
             type="button"
             className="icon-btn"
             onClick={onToggleTheme}
-            aria-label={`Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`}
-            title={`Switch to ${theme === 'dark' ? 'light' : 'dark'} mode`}
+            aria-label={`Switch to ${theme === 'dark' ? 'Espresso Brown' : 'Midnight Dark'} theme`}
+            title={`Switch to ${theme === 'dark' ? 'Espresso Brown' : 'Midnight Dark'} theme`}
           >
             {theme === 'dark' ? <SunIcon /> : <MoonIcon />}
           </button>
