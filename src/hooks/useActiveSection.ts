@@ -10,24 +10,50 @@ export function useActiveSection(sectionIds: readonly string[]): string {
 
     if (elements.length === 0) return;
 
-    const observer = new IntersectionObserver(
-      (entries) => {
-        const visible = entries
-          .filter((entry) => entry.isIntersecting)
-          .sort((a, b) => b.intersectionRatio - a.intersectionRatio);
+    let rafId = 0;
 
-        if (visible.length > 0 && visible[0].target.id) {
-          setActiveId(visible[0].target.id);
-        }
-      },
-      {
-        rootMargin: '-25% 0px -55% 0px',
-        threshold: [0.1, 0.25, 0.5],
+    const updateActive = () => {
+      rafId = 0;
+
+      // If scrolled to the very bottom, activate the last section (Contact)
+      const nearBottom =
+        window.innerHeight + window.scrollY >= document.documentElement.scrollHeight - 24;
+      if (nearBottom) {
+        const last = elements[elements.length - 1];
+        if (last) setActiveId(last.id);
+        return;
       }
-    );
 
-    elements.forEach((el) => observer.observe(el));
-    return () => observer.disconnect();
+      // Reading line: just below the sticky navbar (~28% down the viewport)
+      const readingLine = Math.max(110, Math.round(window.innerHeight * 0.28));
+      let currentId = elements[0].id;
+
+      for (const el of elements) {
+        const rect = el.getBoundingClientRect();
+        if (rect.top <= readingLine) {
+          currentId = el.id;
+        } else {
+          break;
+        }
+      }
+
+      setActiveId((prev) => (prev === currentId ? prev : currentId));
+    };
+
+    const onScroll = () => {
+      if (rafId !== 0) return;
+      rafId = window.requestAnimationFrame(updateActive);
+    };
+
+    updateActive();
+    window.addEventListener('scroll', onScroll, { passive: true });
+    window.addEventListener('resize', onScroll, { passive: true });
+
+    return () => {
+      if (rafId !== 0) window.cancelAnimationFrame(rafId);
+      window.removeEventListener('scroll', onScroll);
+      window.removeEventListener('resize', onScroll);
+    };
   }, [sectionIds]);
 
   return activeId;
