@@ -1,4 +1,5 @@
 import { useEffect, useState } from 'react';
+import { createPortal } from 'react-dom';
 import type { ProjectCategory, ProjectItem } from '../types/portfolio';
 import { ArrowUpRightIcon, CloseIcon, GithubIcon, LayersIcon } from './Icons';
 
@@ -127,83 +128,85 @@ export function ProjectsSection({ projects }: ProjectsSectionProps) {
         </div>
       </div>
 
-      {activeProject && (
-        <div
-          className="modal-backdrop"
-          role="dialog"
-          aria-modal="true"
-          aria-labelledby="project-modal-title"
-          onClick={() => setActiveProject(null)}
-        >
-          <div className="modal-card" onClick={(event) => event.stopPropagation()}>
-            <div className="modal-header">
-              <div>
-                <span className="project-category">{activeProject.category}</span>
-                <h3 id="project-modal-title" className="project-title" style={{ marginTop: 10 }}>
-                  {activeProject.title}
-                </h3>
+      {activeProject &&
+        createPortal(
+          <div
+            className="modal-backdrop"
+            role="dialog"
+            aria-modal="true"
+            aria-labelledby="project-modal-title"
+            onClick={() => setActiveProject(null)}
+          >
+            <div className="modal-card" onClick={(event) => event.stopPropagation()}>
+              <div className="modal-header">
+                <div>
+                  <span className="project-category">{activeProject.category}</span>
+                  <h3 id="project-modal-title" className="project-title" style={{ marginTop: 10 }}>
+                    {activeProject.title}
+                  </h3>
+                </div>
+                <button
+                  type="button"
+                  className="icon-btn"
+                  onClick={() => setActiveProject(null)}
+                  aria-label="Close project notes"
+                >
+                  <CloseIcon />
+                </button>
               </div>
-              <button
-                type="button"
-                className="icon-btn"
-                onClick={() => setActiveProject(null)}
-                aria-label="Close project notes"
-              >
-                <CloseIcon />
-              </button>
+
+              <p className="project-summary">{activeProject.summary}</p>
+
+              <div className="contribution-box" style={{ marginBottom: 16 }}>
+                <span className="contribution-label">My contribution</span>
+                <span className="contribution-text">{activeProject.myContribution}</span>
+              </div>
+
+              <h4 style={{ margin: '18px 0 10px', fontSize: '0.95rem' }}>
+                Technical Notes &amp; Decisions
+              </h4>
+              <ul className="modal-list">
+                {activeProject.architectureHighlights.map((point) => (
+                  <li key={point}>{point}</li>
+                ))}
+              </ul>
+
+              <div className="tag-list">
+                {activeProject.stack.map((tech) => (
+                  <span key={tech} className="tag">
+                    {tech}
+                  </span>
+                ))}
+              </div>
+
+              <div className="project-links">
+                {activeProject.repoUrl && (
+                  <a
+                    href={activeProject.repoUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn btn-secondary"
+                  >
+                    <GithubIcon />
+                    <span>View Repository</span>
+                  </a>
+                )}
+                {activeProject.liveUrl && (
+                  <a
+                    href={activeProject.liveUrl}
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="btn btn-primary"
+                  >
+                    <span>Open Live Demo</span>
+                    <ArrowUpRightIcon />
+                  </a>
+                )}
+              </div>
             </div>
-
-            <p className="project-summary">{activeProject.summary}</p>
-
-            <div className="contribution-box" style={{ marginBottom: 16 }}>
-              <span className="contribution-label">My contribution</span>
-              <span className="contribution-text">{activeProject.myContribution}</span>
-            </div>
-
-            <h4 style={{ margin: '18px 0 10px', fontSize: '0.95rem' }}>
-              Technical Notes &amp; Decisions
-            </h4>
-            <ul className="modal-list">
-              {activeProject.architectureHighlights.map((point) => (
-                <li key={point}>{point}</li>
-              ))}
-            </ul>
-
-            <div className="tag-list">
-              {activeProject.stack.map((tech) => (
-                <span key={tech} className="tag">
-                  {tech}
-                </span>
-              ))}
-            </div>
-
-            <div className="project-links">
-              {activeProject.repoUrl && (
-                <a
-                  href={activeProject.repoUrl}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="btn btn-secondary"
-                >
-                  <GithubIcon />
-                  <span>View Repository</span>
-                </a>
-              )}
-              {activeProject.liveUrl && (
-                <a
-                  href={activeProject.liveUrl}
-                  target="_blank"
-                  rel="noreferrer"
-                  className="btn btn-primary"
-                >
-                  <span>Open Live Demo</span>
-                  <ArrowUpRightIcon />
-                </a>
-              )}
-            </div>
-          </div>
-        </div>
-      )}
+          </div>,
+          document.body
+        )}
     </section>
   );
 }

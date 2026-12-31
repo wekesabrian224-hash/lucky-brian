@@ -1250,7 +1250,7 @@ textarea {
 
 .section.reveal-ready.reveal-visible {
   opacity: 1;
-  transform: translateY(0);
+  transform: none;
 }
 
 @media (max-width: 920px) {
@@ -1267,8 +1267,7 @@ textarea {
   }
 }
 
-@media (max-width: 860px) {
-  .nav-links,
+@media (max-width: 1080px) {
   .cmd-trigger-label,
   .cmd-trigger .kbd {
     display: none;
@@ -1278,6 +1277,17 @@ textarea {
     width: 38px;
     padding: 0;
     justify-content: center;
+  }
+
+  .nav-link {
+    padding: 8px 9px;
+    font-size: 0.86rem;
+  }
+}
+
+@media (max-width: 960px) {
+  .nav-links {
+    display: none;
   }
 
   .mobile-menu-btn {
